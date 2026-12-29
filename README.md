@@ -4,8 +4,6 @@ Steer a squad of survivors down three island evacuation routes. Every soldier ru
 
 ## Play
 
-[Play Tidal Tactics on GitHub Pages](https://starbugstone.github.io/tidal-tactics/)
-
 Open `dist/index.html` in a modern mobile or desktop browser. The standalone file includes the entire campaign, illustrated terrain and sprites, fonts and recorded sound effects. All three operations are available from the briefing.
 
 | Control | Action |
